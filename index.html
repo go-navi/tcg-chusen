@@ -322,7 +322,7 @@ flex: none; min-width: 86px; color: var(--ink);
 <header class="masthead">
 <div class="mast-top">
 <h1 class="site-name"><span class="name-stamp">抽選</span>トレカ抽選ナビ</h1>
-<span class="asof">データ確認日 <b>2026年11月27日（金）</b></span>
+<span class="asof">データ確認日 <b>2026年11月28日（土）</b></span>
 </div>
 <p class="tagline">ポケモンカードとワンピースカードの抽選販売を、公式発表ベースでまとめた一覧。締切が近い順に並ぶので、応募し忘れ防止にどうぞ。応募は各公式ページから行ってください。</p>
 <div class="summary" id="summary" aria-live="polite"></div>
@@ -400,7 +400,7 @@ flex: none; min-width: 86px; color: var(--ink);
 
 <footer class="site-foot">
 <p class="disc"><b>ご利用にあたって：</b>掲載情報は各販売店・公式サイトの発表をもとに作成していますが、受付期間・条件は変更・中止される場合があります。<b>情報は各公式サイトでご確認ください。</b>「未確認」と表示している項目は、確認時点で公式発表から特定できなかったものです。</p>
-<p>データ確認日：2026年11月27日 ／ 本ページは非公式の情報まとめです。ポケモンカード・ワンピースカードの抽選への応募は、各公式ページからご自身で行ってください。</p>
+<p>データ確認日：2026年11月28日 ／ 本ページは非公式の情報まとめです。ポケモンカード・ワンピースカードの抽選への応募は、各公式ページからご自身で行ってください。</p>
 <p>本サイトでは第三者配信の広告サービスを利用しています。広告配信事業者は、ユーザーの興味に応じた広告を表示するためにCookieを使用することがあります。</p>
 </footer>
 </div>
@@ -1189,10 +1189,9 @@ game: "poke",
 product: "30th CELEBRATION 追加抽選（第4回）",
 store: "ポケモンセンターオンライン",
 method: "オンライン",
-methodDetail: "ポケモンセンターオンラインで受付",
-start: null, end: null,
-periodText: "2026年12月頃 開始予定（詳細は未発表）",
-announce: null, announceText: null,
+methodDetail: "本人認証済み枠／未認証枠の2枠制",
+start: "2026-12-01T14:00:00+09:00", end: "2026-12-07T16:59:00+09:00",
+announce: "2026-12-16T00:00:00+09:00", announceText: "2026年12月16日（水）〜17日（木）",
 purchase: null,
 price: null,
 priceList: [
@@ -1200,10 +1199,26 @@ priceList: [
 ["プレミアムデッキセット エーフィ・ブラッキー", "6,200円"],
 ["30th CELEBRATION FUTURISTIC BOX", "27,500円"]
 ],
-limit: null,
-note: "対象は上記3商品。開始日・応募条件などの詳細は決まり次第、公式で案内される予定です。",
-url: "https://www.pokemoncenter-online.com/pokemon-card-game/booster-packs/",
-urlNote: "ポケモンセンターオンライン 拡張パック一覧"
+limit: "1人1回",
+note: "対象は上記3商品。自分の認証状態と違う枠に応募すると落選になるので注意。注文期間は公式お知らせの画像内に記載のため未確認。",
+url: "https://www.pokemoncenter-online.com/news/?id=20261127",
+urlNote: "ポケモンセンターオンライン お知らせ（2026年11月27日）"
+},
+{
+id: "poke-pokecen-figure30th",
+game: "poke",
+product: "ポケモンカードゲーム カードイラストフィギュアコレクション 30th CELEBRATION",
+store: "ポケモンセンターオンライン",
+method: "オンライン",
+methodDetail: "本人認証済み枠／未認証枠の2枠制",
+start: "2026-11-27T16:00:00+09:00", end: "2026-11-30T16:59:00+09:00",
+announce: "2026-12-04T15:00:00+09:00", announceText: "2026年12月4日（金）15:00以降",
+purchase: "2026年12月4日（金）15:00〜12月8日（火）16:59（お届けは2027年2月1日〜15日発送予定）",
+price: "1,800円",
+limit: "1人1回",
+note: "ピカチュウのフィギュア＋カード1枚のセット商品。自分の認証状態と違う枠に応募すると落選になるので注意。",
+url: "https://www.pokemoncenter-online.com/news/?id=20261120",
+urlNote: "ポケモンセンターオンライン お知らせ（2026年11月20日）"
 }
 ];
 
